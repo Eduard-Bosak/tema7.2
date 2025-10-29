@@ -287,6 +287,3 @@ celery -A tasks worker --loglevel=info --pool=solo
 
 Проект создан в учебных целях.
 
-## 👤 Автор
-
-Студент курса "Продвинутый Python"
